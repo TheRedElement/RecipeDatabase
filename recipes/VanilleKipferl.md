@@ -10,7 +10,7 @@ category:
   - tradition
 country:
   - austria
-duration_min:
+duration_min: 160
 todo: false
 acknowledgements:
   - Oma Berni
@@ -44,7 +44,7 @@ paginate: false
 ## Recipe
 
 ### Dough
-1. cut **butter** in small pieces
+1. grate **butter**
 	1. **butter** shall at room temperature but not warm (place in fridge for a bit if necessary)
 2. mix **flour**, **almonds**, **sugar**, **salt**, **butter**, **milk**
 3. knead into dough
