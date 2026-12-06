@@ -61,7 +61,7 @@ paginate: false
 
 #### Pretty but slow
 1. place left hand palm up
-2. from the entire dough-batch take about $\pu{cm^3}$ and place it about where the knuckle of your middle finger is
+2. from the entire dough-batch take about $2\pu{cm^3}$ and place it about where the knuckle of your middle finger is
 3. repeat until the center of the [Kipferl](../resources/Kipferl.md) is $\approx\pu{0.5cm}$ in diameter
   4. with your flat right hand stroke towards your body applying light pressure
   5. simultaneously the left hand curls slightly
