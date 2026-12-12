@@ -28,6 +28,7 @@ paginate: false
 |garlic powder|1.5 tsp|
 |salt|1 tsp|
 |pepper|0.5 tsp|
+|cornstarch|0.5 tap|
 
 ## Recipe
 ### Seasoning
@@ -42,6 +43,9 @@ paginate: false
 	1. toss with hand
 5. add [Seasoning](#Seasoning)
 	1. toss with hand until **potatoes** are well-covered
+6. mix **cornstarch** with water
+7. add to bowl
+8. toss with hand
 6. spread **potatoes** on oven-tray
 7. bake for $35\,min$ ([Fan Grill](OvenSettings.md#Fan%20Grill), [Conventional](OvenSettings.md#Conventional))
 	1. turn once after $20\,min$
@@ -50,3 +54,4 @@ paginate: false
 * [SourcreamSauce](SourcreamSauce)
 
 ## Notes
+- **cornstarch** makes the wedges more crunchy
