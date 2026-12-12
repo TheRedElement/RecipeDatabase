@@ -51,7 +51,7 @@ paginate: false
 	1. turn once after $20\,min$
 
 ## Dipping Sauces that Fit
-* [SourcreamSauce](SourcreamSauce)
+- [SauceSourCream](SauceSourCream.md)
 
 ## Notes
 - **cornstarch** makes the wedges more crunchy
