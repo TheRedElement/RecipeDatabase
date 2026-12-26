@@ -28,7 +28,7 @@ paginate: false
 |garlic powder|1.5 tsp|
 |salt|1 tsp|
 |pepper|0.5 tsp|
-|cornstarch|0.5 tap|
+|cornstarch|0.5 tsp|
 
 ## Recipe
 ### Seasoning
@@ -47,7 +47,7 @@ paginate: false
 7. add to bowl
 8. toss with hand
 6. spread **potatoes** on oven-tray
-7. bake for $35\,min$ ([Fan Grill](OvenSettings.md#Fan%20Grill), [Conventional](OvenSettings.md#Conventional))
+7. bake for $35\,min$ ([Fan Grill](OvenSettings.md#Fan%20Grill), central rack)
 	1. turn once after $20\,min$
 
 ## Dipping Sauces that Fit
