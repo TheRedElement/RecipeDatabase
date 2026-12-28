@@ -16,18 +16,27 @@ links:
 
 # Pizza
 
-|Ingredient|Amount (4 portions)|
-| :- | :- |
+|Ingredient|Amount (4 portions)|Alternative units|
+| :- | :- | :- |
+|flour|1000 g|
+|water|700 mL|70% hydration|
+|yeast|
+|salt|
+
+|Tool|
+| :- |
+|Small container with lid|
+|Large container with lid|
 
 ## Recipe
 
 ### Pre-dough
 
-|Ingredient|Amount (relative to total)|
+|Ingredient|Amount|
 | :- | :- |
-|flour|1/3|
-|water|1/3|
-|yeast|1/3|
+|flour|300g of total|
+|water|300mL of total|
+|yeast|3g of total|
 
 1. in a container with a lid
 2. add **flour** to a container
@@ -45,6 +54,24 @@ links:
 > once [Pre-dough](#Pre-dough) is done, it should have a lot of bubbles (fermentation)
 
 ### Main-dough
+
+|Ingredient|Amount (relative to total)|
+| :- | :- |
+|flour|700g|
+|water|400mL|
+|yeast||
+|salt||
+
+> prepare something to remove dough from your hands post kneading (dough-card, spatula)
+
+1. in the large container with lid add
+	1. **water**
+	2. [Pre-dough](#Pre-dough)
+	3. **salt***
+2. mix a little
+3. add **flour**
+4. mix/knead well with hands
+	1. until all the liquid is absorbed by the flour
 
 ## Freezing
 
