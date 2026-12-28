@@ -70,8 +70,11 @@ links:
 	3. **salt***
 2. mix a little
 3. add **flour**
-4. mix/knead well with hands
-	1. until all the liquid is absorbed by the flour
+4. mix with hands
+	1. until one consistent mass is formed
+5. place on working-surface
+6. knead well ($\approx \mathrm{5\,min}$)
+	1. until **flour** is binding the **water**
 
 ## Freezing
 
