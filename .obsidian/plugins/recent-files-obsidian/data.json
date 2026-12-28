@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Marmelade",
+      "path": "recipes/Marmelade.md"
+    },
+    {
       "basename": "Osterschinken",
       "path": "recipes/Osterschinken.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "SourDoughStarter",
       "path": "recipes/SourDoughStarter.md"
-    },
-    {
-      "basename": "@Smith2020_DESSN",
-      "path": "vault/papers/@Smith2020_DESSN.md"
     }
   ],
   "omittedPaths": [],
