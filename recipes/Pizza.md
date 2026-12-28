@@ -22,6 +22,7 @@ links:
 |water|700 mL|70% hydration|
 |yeast|
 |salt|
+|oil (olive)|
 
 |Tool|
 | :- |
@@ -64,6 +65,8 @@ links:
 
 > prepare something to remove dough from your hands post kneading (dough-card, spatula)
 
+#### Base
+
 1. in the large container with lid add
 	1. **water**
 	2. [Pre-dough](#Pre-dough)
@@ -75,6 +78,46 @@ links:
 5. place on working-surface
 6. knead well ($\approx \mathrm{5\,min}$)
 	1. until **flour** is binding the **water**
+	2. the faster the movements, the less sticky the dough will be
+	3. ideally almost nothing stays back on the working-surface once done
+7. cover dough surface with a little bit of **olive oil**
+	1. helps prevents drying out of dough
+8. cover with large container
+9. let rest for $\mathrm{30\,min}$
+
+#### Stretch and fold
+
+1. cover hands in a little bit of **olive oil**
+2. repeat until you have a nice dough ball with smooth surface
+	1. pick the dough up from the center with both hands
+	2. stretch by moving your hands upwards
+	3. fold over itself
+	4. rotate by $\mathrm{90^\circ}$
+3. dough should almost not be sticky anymore
+4. shape into ball (high surface tension)
+5. cover surface with a little bit of **olive oil**
+6. cover surface of container with a little bit of **olive oil**
+	1. so the dough easily separates from the container later
+7. place dough in container and cover with lid
+8. place into fridge for $\mathrm{24\,h}$
+
+> creates surface tension (avoids stickiness, adds gluten structure)
+
+#### Portioning
+
+1. add **flour** onto working surface
+2. place dough onto working-surface
+3. portion into $\mathrm{280\,g}$ pieces
+4. for each portion
+	1. repeat until smooth surface emerges
+		1. fold surface inward from left (surface tension)
+		2. fold surface inward from right (surface tension)
+		3. rotate $\mathrm{90^\circ}$
+	2. seal opposite end by squeezing
+	3. place on working surface (squeezed side down)
+	4. shape into ball
+	5. place into container and cover with lid
+	6. let rest for $\mathrm{2\,h}$
 
 ## Freezing
 
