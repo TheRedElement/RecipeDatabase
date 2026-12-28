@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Pizza",
+      "path": "recipes/Pizza.md"
+    },
+    {
       "basename": "Marmelade",
       "path": "recipes/Marmelade.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Bread_SourDough",
       "path": "recipes/Bread_SourDough.md"
-    },
-    {
-      "basename": "SourDoughStarter",
-      "path": "recipes/SourDoughStarter.md"
     }
   ],
   "omittedPaths": [],
