@@ -42,7 +42,9 @@ links:
 7. place in fridge for $\mathrm{24\,h}$
 	8. ideally at $\approx \mathrm{7^\circ C}$
 
-### Dough
+> once [Pre-dough](#Pre-dough) is done, it should have a lot of bubbles (fermentation)
+
+### Main-dough
 
 ## Freezing
 
