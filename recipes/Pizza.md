@@ -23,6 +23,7 @@ links:
 |yeast|
 |salt|
 |oil (olive)|
+|tomato|400 g|
 
 |Tool|
 | :- |
@@ -118,6 +119,23 @@ links:
 	4. shape into ball
 	5. place into container and cover with lid
 	6. let rest for $\mathrm{2\,h}$
+
+### Tomato sauce
+
+|Ingredient|Amount|
+| :- | :- |
+|tomatoes|400g|
+|salt|0.5tsp|
+|olive oil|0.5tsp|
+|basil|6 leaves|
+
+1. slightly puree **tomatoes** (from tin) with hands
+	1. degree of smoothness depends on your taste
+2. reduce liquid
+	1. roll **kitchen towel** in cylinder
+	2. place into tomato sauce
+		1. will pull liquids out of tomato sauce
+3. add **salt**, **olive oil**, **basil**
 
 ## Freezing
 
