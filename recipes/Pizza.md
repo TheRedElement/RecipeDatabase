@@ -25,9 +25,10 @@ links:
 |flour|1000 g|
 |water|700 mL|70% hydration|
 |yeast|3 g|
-|salt|
-|oil (olive)|
+|salt|18 g|
+|oil (olive)|2 tbsp|
 |tomato|400 g|
+|semolina|0 g|
 
 |Tool|Notes|
 | :- | :- |
@@ -68,9 +69,13 @@ links:
 | :- | :- |
 |flour|700 g|
 |water|400 mL|
-|salt||
+|salt|15 g|
+|oil (olive)|0 mL|
 
 > prepare something to remove dough from your hands post kneading (dough-card, spatula)
+
+> [!IMPORTANT]
+> **water** has to be cold
 
 #### Base
 
@@ -133,8 +138,8 @@ links:
 |Ingredient|Amount|
 | :- | :- |
 |tomatoes|400 g|
-|salt|0.5 tsp|
-|olive oil|0.5 tsp|
+|salt|3 tsp|
+|oil (olive)|0.5 tsp|
 |basil|6 leaves|
 
 1. slightly puree **tomatoes** (from tin) with hands
@@ -149,7 +154,7 @@ links:
 
 |Ingredient|Amount|
 | :- | :- |
-|semolina||
+|semolina|0 g|
 
 > [!IMPORTANT]
 > 1. place pizza steel into oven at central rack
@@ -184,7 +189,7 @@ links:
 	2. a little bit of **parmesan**
 	3. **mozzarella**
 		1. ideally use **fior di latte** or dry **mozzarella**
-	4. other toppings
+	4. other **toppings**
 
 ### Baking in your home oven
 
