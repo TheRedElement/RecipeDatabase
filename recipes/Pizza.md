@@ -218,6 +218,12 @@ links:
 4. freeze for $\mathrm{3\,h}$
 5. transfer to a ziplock bag
 
+#### Making a new pizza
+
+1. let the dough come to room temperature on your counter-top
+	1. otherwise it won't stretch properly
+	2. make sure to not let it sit for too long ($\lesssim \mathrm{2h}$) as this could lead to bacteria
+
 ### Complete pizza (par baking)
 
 1. assemble pizza ([Bringing it together](#Bringing%20it%20together)) without adding toppings
@@ -231,24 +237,24 @@ links:
 	1. make sure to cover as tightly as possible
 6. place back in freezer
 
+#### Baking
+
+1. place pizza steel into oven at central rack
+2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+3. bake for $\approx \mathrm{5\,min}$
+
 ### Complete pizza (raw)
 
 1. place pizzas resulting from [Bringing it together](#Bringing%20it%20together) onto tray for freezing
 2. place into freezer for $\mathrm{XXX\,h}$
 3. transfer to ziplock bag
 
-## Baking frozen pizza
+#### Baking
 
-### Par baked
-
-1. place pizza steel into oven at central rack
-2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
-3. bake for $\approx \mathrm{5\,min}$
-
-### Raw
 1. place pizza steel into oven at central rack
 2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
 3. bake for $\approx \mathrm{18\,min}$
+
 
 ## Notes
 
