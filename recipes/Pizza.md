@@ -15,6 +15,7 @@ links:
   - https://youtu.be/Kg3hwmlCb5w?si=ECg-mSBzRINsT8w2
   - https://youtu.be/IAA4zi38jSk?si=1jWvWrZIc0u2Xz-K
   - https://thatpizzakitchen.com/how-to-make-pizza-without-a-pizza-stone/
+  - https://www.tasteofhome.com/article/can-you-freeze-pizza-dough/
 ---
 
 # Pizza
