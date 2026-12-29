@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Pizza",
+      "path": "recipes/Pizza.md"
+    },
+    {
       "basename": "Strankerlgulasch",
       "path": "recipes/Strankerlgulasch.md"
     },
@@ -11,10 +15,6 @@
     {
       "basename": "Lebkuchen",
       "path": "recipes/Lebkuchen.md"
-    },
-    {
-      "basename": "Pizza",
-      "path": "recipes/Pizza.md"
     },
     {
       "basename": "Marmelade",

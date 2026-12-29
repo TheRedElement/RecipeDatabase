@@ -16,6 +16,7 @@ links:
   - https://youtu.be/IAA4zi38jSk?si=1jWvWrZIc0u2Xz-K
   - https://thatpizzakitchen.com/how-to-make-pizza-without-a-pizza-stone/
   - https://www.tasteofhome.com/article/can-you-freeze-pizza-dough/
+  - https://www.facebook.com/reel/2198674710931047
 ---
 
 # Pizza
@@ -217,7 +218,20 @@ links:
 4. freeze for $\mathrm{3\,h}$
 5. transfer to a ziplock bag
 
-### Complete pizza
+### Complete pizza (par baking)
+
+1. assemble pizza ([Bringing it together](#Bringing%20it%20together)) without adding toppings
+	1. just add a little bit of tomato sauce so the pizza doesn't burn when baking
+2. bake pizza for $\approx \mathrm{3\,min}$ ([Baking in your home oven](#Baking%20in%20your%20home%20oven))
+	1. just enough so the crust hardens
+3. add toppings (including a little more [Tomato sauce](#Tomato%20sauce))
+	1. make sure toppings are freezable
+4. place into freezer for $\mathrm{30\,min}$ (flash-freeze)
+5. transfer to ziplock bag/plastic wrap
+	1. make sure to cover as tightly as possible
+6. place back in freezer
+
+### Complete pizza (raw)
 
 1. place pizzas resulting from [Bringing it together](#Bringing%20it%20together) onto tray for freezing
 2. place into freezer for $\mathrm{XXX\,h}$
