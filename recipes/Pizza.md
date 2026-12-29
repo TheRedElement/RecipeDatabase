@@ -223,6 +223,7 @@ links:
 1. let the dough come to room temperature on your counter-top
 	1. otherwise it won't stretch properly
 	2. make sure to not let it sit for too long ($\lesssim \mathrm{2h}$) as this could lead to bacteria
+2. proceed as usual ([Bringing it together](#Bringing%20it%20together))
 
 ### Complete pizza (par baking)
 
