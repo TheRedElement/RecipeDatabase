@@ -108,13 +108,13 @@ paginate: false
 
 #todo 
 
-|Ingredient|Amount (?? pieces)|Alternative Units|
+|Ingredient|Amount (70 pieces)|Alternative Units|
 | :- | :- | :- |
 |flour|500 g||
 |sugar|240 g||
 |baking powder|8 g||
 |cinnamon |4 tsp||
-|coffee||
+|coffee|125 mL|
 |allspice |0.5 tsp|
 |cardamom |0.5 tsp|
 |clove powder |0.5 tsp|
@@ -125,7 +125,7 @@ paginate: false
 |mace |0.25 tsp|
 |oil|-||
 |nuts||
-|dried fruits||
+|dried fruits|75 g|
 |rum||
 
 1. the day before baking
@@ -134,8 +134,7 @@ paginate: false
 #### Prep
 1. prepare [LebkuchenGewuerz](LebkuchenGewuerz.md)
 2. chop **nuts**
-3. in a pan roast $120\,\mathrm{g}$ of **sugar** until brown
-4. infuse with **coffee**
+3. mix $120\,\mathrm{g}$ of **sugar** until brown with **coffee**
 
 #### Baking & dough
 1. preheat oven to $180\mathrm{^\circ C}$ [Fan-Forced](OvenSettings.md#Fan-Forced)
@@ -143,7 +142,7 @@ paginate: false
 3. add [LebkuchenGewuerz](LebkuchenGewuerz.md), **dried fruits**, **sugar**, **coffee-sugar**
 4. stir until not too viscous
 5. place mass onto baking tray
-6. bake quickly for $???\,\mathrm{min}$
+6. bake quickly for $\mathrm{13\,min}$
 7. cut in small pieces
 
 ## Notes

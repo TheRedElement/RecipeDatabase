@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Lebkuchen",
+      "path": "recipes/Lebkuchen.md"
+    },
+    {
       "basename": "Strankerlgulasch",
       "path": "recipes/Strankerlgulasch.md"
     },
@@ -23,10 +27,6 @@
     {
       "basename": "Reindling",
       "path": "recipes/Reindling.md"
-    },
-    {
-      "basename": "Lebkuchen",
-      "path": "recipes/Lebkuchen.md"
     },
     {
       "basename": "LebkuchenGewuerz",
