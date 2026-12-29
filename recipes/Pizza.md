@@ -24,15 +24,16 @@ links:
 | :- | :- | :- |
 |flour|1000 g|
 |water|700 mL|70% hydration|
-|yeast|
+|yeast|3 g|
 |salt|
 |oil (olive)|
 |tomato|400 g|
 
-|Tool|
-| :- |
+|Tool|Notes|
+| :- | :- |
 |Small container with lid|
 |Large container with lid|
+|Pizza stone|alternatively baking tray|
 
 - #resource https://doughguy.co/pages/dough
 
@@ -42,15 +43,15 @@ links:
 
 |Ingredient|Amount|
 | :- | :- |
-|flour|300g of total|
-|water|300mL of total|
-|yeast|3g of total|
+|flour|300 g|
+|water|300 mL|
+|yeast|3 g|
 
 1. in a container with a lid
 2. add **flour** to a container
 	1. ideally the container has a lid
 3. in separate container
-	1. dissolve **yeast** in of **water**
+	1. dissolve **yeast** in **water**
 4. pour water-yeast mixture over **flour**
 5. mix well (i.e., using spoon) until all the liquid is absorbed by **flour**
 	1. should be a pudding-like consistency
@@ -63,11 +64,10 @@ links:
 
 ### Main-dough
 
-|Ingredient|Amount (relative to total)|
+|Ingredient|Amount|
 | :- | :- |
-|flour|700g|
-|water|400mL|
-|yeast||
+|flour|700 g|
+|water|400 mL|
 |salt||
 
 > prepare something to remove dough from your hands post kneading (dough-card, spatula)
