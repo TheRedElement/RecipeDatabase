@@ -59,7 +59,7 @@ links:
 	2. try to eliminate all large-scale coagulates of flour
 6. loosely add lid on top of container
 7. place in fridge for $\mathrm{24\,h}$
-	8. ideally at $\approx \mathrm{7^\circ C}$
+	1. ideally at $\approx \mathrm{7^\circ C}$
 
 > once [Pre-dough](#Pre-dough) is done, it should have a lot of bubbles (fermentation)
 
