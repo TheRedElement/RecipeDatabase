@@ -8,6 +8,7 @@ duration_min: 60
 todo: true
 acknowledgements:
 links:
+  - https://www.gutekueche.at/strankerlgulasch-aus-kaernten-rezept-24774
 theme: tre_light
 marp: false
 paginate: false
