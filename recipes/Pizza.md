@@ -14,6 +14,7 @@ acknowledgements:
 links:
   - https://youtu.be/Kg3hwmlCb5w?si=ECg-mSBzRINsT8w2
   - https://youtu.be/IAA4zi38jSk?si=1jWvWrZIc0u2Xz-K
+  - https://thatpizzakitchen.com/how-to-make-pizza-without-a-pizza-stone/
 ---
 
 # Pizza
@@ -149,7 +150,13 @@ links:
 | :- | :- |
 |semolina||
 
-> preheat your oven to $\mathrm{450^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+> [!IMPORTANT]
+> 1. place pizza steel into oven at central rack
+> preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+> for at least $\mathrm{45\,min}$
+
+> [!NOTE]
+>  you can use an inverted baking tray if you don't have a pizza steel
 
 #### Dough shaping
 
@@ -178,9 +185,13 @@ links:
 		1. ideally use **fior di latte** or dry **mozzarella**
 	4. other toppings
 
-### Baking
+### Baking in your home oven
 
-1. place pizza onto 
+1. transfer pizza onto pizza steel
+	1. do this *without* taking the pizza steel out of the oven
+	2. this is easiest done using a pizza shovel
+		1. alternatively you could use a large piece of cardboard or a thin wooden cutting board
+2. bake for $\approx \mathrm{12\,min}$
 
 
 ## Freezing
@@ -188,6 +199,10 @@ links:
 ### Pizza dough
 
 ### Complete pizza
+
+## Baking frozen pizza
+
+1. bake for $\approx \mathrm{12\,min}$
 
 ## Notes
 
