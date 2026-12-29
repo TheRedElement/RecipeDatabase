@@ -239,6 +239,13 @@ links:
 
 ## Baking frozen pizza
 
+### Par baked
+
+1. place pizza steel into oven at central rack
+2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+3. bake for $\approx \mathrm{5\,min}$
+
+### Raw
 1. place pizza steel into oven at central rack
 2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
 3. bake for $\approx \mathrm{18\,min}$
