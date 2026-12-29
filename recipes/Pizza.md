@@ -139,12 +139,16 @@ links:
 
 #### Tomato sauce
 
-|Ingredient|Amount|
-| :- | :- |
-|tomatoes|400 g|
-|salt|3 tsp|
-|oil (olive)|0.5 tsp|
-|basil|6 leaves|
+> ingredients have to be adjusted to taste
+
+|Ingredient|Amount|Note|
+| :- | :- | :- |
+|tomatoes (canned)|400 g|either crushed or peeled|
+|salt|2 tsp|adjust based on saltiness level|
+|oil (olive)|0.5 tsp||
+|basil|6 leaves|you can also use dried basil (3 tsp)|
+|oregano|2 tsp|
+|sugar|1 tsp|if you want to have less acidity|
 
 1. slightly puree **tomatoes** (from tin) with hands
 	1. degree of smoothness depends on your taste
@@ -152,7 +156,7 @@ links:
 	1. roll **kitchen towel** in cylinder
 	2. place into tomato sauce
 		1. will pull liquids out of tomato sauce
-3. add **salt**, **olive oil**, **basil**
+3. add **salt**, **olive oil**, **basil**, (**oregano**, **sugar**)
 
 ### Bringing it together
 
