@@ -29,6 +29,7 @@ links:
 |yeast|3 g|
 |salt|18 g|
 |oil (olive)|2 tbsp|
+|basil|6 leaves|
 |tomato|400 g|
 |semolina|0 g|
 
