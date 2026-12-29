@@ -152,11 +152,11 @@ links:
 
 > [!IMPORTANT]
 > 1. place pizza steel into oven at central rack
-> preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
-> for at least $\mathrm{45\,min}$
+> 2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+> 	1. for at least $\mathrm{45\,min}$
 
 > [!NOTE]
->  you can use an inverted baking tray if you don't have a pizza steel
+>  you can use an *inverted baking tray* if you don't have a pizza steel
 
 #### Dough shaping
 
@@ -196,13 +196,29 @@ links:
 
 ## Freezing
 
+> [!INFO]
+> frozen pizza will last for $\approx \mathrm{3\,months}$
+
 ### Pizza dough
+
+1. using the dough balls created in [Portioning](#Portioning)
+2. lightly cover each of them with **olive oil**
+	1. prevents freezer burn
+3. place balls onto baking sheet
+4. freeze for $\mathrm{3\,h}$
+5. transfer to a ziplock bag
 
 ### Complete pizza
 
+1. place pizzas resulting from [Bringing it together](#Bringing%20it%20together) onto tray for freezing
+2. place into freezer for $\mathrm{XXX\,h}$
+3. transfer to ziplock bag
+
 ## Baking frozen pizza
 
-1. bake for $\approx \mathrm{12\,min}$
+1. place pizza steel into oven at central rack
+2. preheat your oven to $\mathrm{260^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+3. bake for $\approx \mathrm{18\,min}$
 
 ## Notes
 
