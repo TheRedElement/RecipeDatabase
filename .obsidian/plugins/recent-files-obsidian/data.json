@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Strankerlgulasch",
+      "path": "recipes/Strankerlgulasch.md"
+    },
+    {
       "basename": "Pizza",
       "path": "recipes/Pizza.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "ApfelKrenSuppe",
       "path": "recipes/ApfelKrenSuppe.md"
-    },
-    {
-      "basename": "Bread_SourDough",
-      "path": "recipes/Bread_SourDough.md"
     }
   ],
   "omittedPaths": [],
