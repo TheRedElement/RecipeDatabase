@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "PotatoWedges",
+      "path": "recipes/PotatoWedges.md"
+    },
+    {
       "basename": "Lebkuchen",
       "path": "recipes/Lebkuchen.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "FaschierteLaibchen",
       "path": "recipes/FaschierteLaibchen.md"
-    },
-    {
-      "basename": "ApfelKrenSuppe",
-      "path": "recipes/ApfelKrenSuppe.md"
     }
   ],
   "omittedPaths": [],
