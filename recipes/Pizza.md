@@ -20,6 +20,8 @@ links:
 
 # Pizza
 
+- duration: $\mathrm{24\,h}$ + $\mathrm{24\,h}$ + $\mathrm{2\,h}$
+
 |Ingredient|Amount (4 portions)|Alternative units|
 | :- | :- | :- |
 |flour|1000 g|
