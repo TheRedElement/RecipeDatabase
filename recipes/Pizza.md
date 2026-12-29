@@ -26,11 +26,11 @@ links:
 | :- | :- | :- |
 |flour|1000 g|
 |water|700 mL|70% hydration|
-|yeast|3 g|
-|salt|18 g|
-|oil (olive)|2 tbsp|
-|basil|6 leaves|
 |tomato|400 g|
+|salt|18 g|
+|basil|6 leaves|
+|oil (olive)|6 mL|2 tbsp|
+|yeast|3 g|
 |semolina|0 g|
 
 |Tool|Notes|
