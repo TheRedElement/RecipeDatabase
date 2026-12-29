@@ -1,17 +1,19 @@
 ---
-tags: 
+tags:
 category:
   - cooking
 country:
   - italy
-duration_min: 
+duration_min:
 todo: true
 theme: tre_light
 marp: false
 paginate: false
-aliases: 
-acknowledgements: 
+aliases:
+acknowledgements:
 links:
+  - https://youtu.be/Kg3hwmlCb5w?si=ECg-mSBzRINsT8w2
+  - https://youtu.be/IAA4zi38jSk?si=1jWvWrZIc0u2Xz-K
 ---
 
 # Pizza
@@ -29,6 +31,8 @@ links:
 | :- |
 |Small container with lid|
 |Large container with lid|
+
+- #resource https://doughguy.co/pages/dough
 
 ## Recipe
 
@@ -120,13 +124,15 @@ links:
 	5. place into container and cover with lid
 	6. let rest for $\mathrm{2\,h}$
 
-### Tomato sauce
+### Toppings
+
+#### Tomato sauce
 
 |Ingredient|Amount|
 | :- | :- |
-|tomatoes|400g|
-|salt|0.5tsp|
-|olive oil|0.5tsp|
+|tomatoes|400 g|
+|salt|0.5 tsp|
+|olive oil|0.5 tsp|
 |basil|6 leaves|
 
 1. slightly puree **tomatoes** (from tin) with hands
@@ -136,6 +142,46 @@ links:
 	2. place into tomato sauce
 		1. will pull liquids out of tomato sauce
 3. add **salt**, **olive oil**, **basil**
+
+### Bringing it together
+
+|Ingredient|Amount|
+| :- | :- |
+|semolina||
+
+> preheat your oven to $\mathrm{450^\circ C}$ [Fan Grill](OvenSettings.md#Fan%20Grill)
+
+#### Dough shaping
+
+1. add semolina onto dough balls (while still in container)
+	1. put a good amount on there
+		1. prevents sticking
+2. for each dough ball
+	1. take out of container
+	2. place into semolina bed
+	3. turn once (so it's covered on both sides)
+	4. place onto working surface
+	5. ensure that dough ball is nice and round
+	6. starting from the center, press air out of pizza towards the border
+	7. place fists into center without air and pick dough up
+	8. rotate dough clockwise and let gravity stretch it little by little until you reach the wished size
+	9. place back on working surface
+
+#### Topping
+
+1. add [Tomato sauce](#Tomato%20sauce)
+	1. make sure to not add to much (otherwise the pizza will be too moist and might not cook properly and stick)
+2. add
+	1. a bit of **basil**
+	2. a little bit of **parmesan**
+	3. **mozzarella**
+		1. ideally use **fior di latte** or dry **mozzarella**
+	4. other toppings
+
+### Baking
+
+1. place pizza onto 
+
 
 ## Freezing
 
