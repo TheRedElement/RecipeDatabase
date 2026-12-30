@@ -97,6 +97,7 @@ links:
 	1. until **flour** is binding the **water**
 	2. the faster the movements, the less sticky the dough will be
 	3. ideally almost nothing stays back on the working-surface once done
+7. end with one or two stretch and gold cycles to have a compact loaf
 7. cover dough surface with a little bit of **olive oil**
 	1. helps prevents drying out of dough
 8. cover with large container
