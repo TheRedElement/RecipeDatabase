@@ -41,10 +41,10 @@ links:
 
 |Tool|Notes|
 | :- | :- |
-|small container with lid|
-|large container with lid|
+|small container with lid|~2 L volume (but more deep than wide)|
+|large container with lid|~5 L volume (but more wide than deep)|
 |pizza stone|alternatively baking tray|
-|pizza peel|alternatively you can use a wooden cutting board|
+|pizza peel|alternatively wooden cutting board|
 
 - #resource https://doughguy.co/pages/dough
 

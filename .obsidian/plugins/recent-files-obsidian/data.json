@@ -5,6 +5,14 @@
       "path": "recipes/Pizza.md"
     },
     {
+      "basename": "Bread_SourDough",
+      "path": "recipes/Bread_SourDough.md"
+    },
+    {
+      "basename": "KaerntnerHausbrot",
+      "path": "recipes/KaerntnerHausbrot.md"
+    },
+    {
       "basename": "Strankerlgulasch",
       "path": "recipes/Strankerlgulasch.md"
     },
@@ -169,10 +177,6 @@
       "path": "recipes/Chiapudding.md"
     },
     {
-      "basename": "KaerntnerHausbrot",
-      "path": "recipes/KaerntnerHausbrot.md"
-    },
-    {
       "basename": "BreadCroutons",
       "path": "recipes/BreadCroutons.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Roesti",
       "path": "recipes/Roesti.md"
-    },
-    {
-      "basename": "FaschierteLaibchen",
-      "path": "recipes/FaschierteLaibchen.md"
     }
   ],
   "omittedPaths": [],
