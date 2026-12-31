@@ -176,7 +176,7 @@ links:
 1. slightly puree **tomatoes** (from tin) with hands
 	1. degree of smoothness depends on your taste
 2. reduce liquid
-	1. roll **kitchen towel** in cylinder
+	1. roll **paper towel** in cylinder
 	2. place into tomato sauce
 		1. will pull liquids out of tomato sauce
 3. add **salt**, **olive oil**, **basil**, (**oregano**, **sugar**)
