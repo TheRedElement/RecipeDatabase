@@ -33,7 +33,7 @@ links:
 |flour|1000 g|
 |water|700 mL|70% hydration|
 |tomato|400 g|
-|salt|18 g|
+|salt|20 g|
 |basil|6 leaves|
 |oil (olive)|6 mL|2 tbsp|
 |yeast|3 g|
@@ -83,7 +83,7 @@ links:
 | :- | :- |
 |flour|700 g|
 |water|400 mL|
-|salt|15 g|
+|salt|18 g|
 |oil (olive)|0 mL|
 
 > [!IMPORTANT] prepare something to remove dough from your hands post kneading (dough-card, spatula)
@@ -167,7 +167,7 @@ links:
 |Ingredient|Amount|Note|
 | :- | :- | :- |
 |tomatoes (canned)|400 g|either crushed or peeled|
-|salt|2 tsp|adjust based on saltiness level|
+|salt|1.5 tsp|adjust based on saltiness level|
 |oil (olive)|0.5 tsp||
 |basil|6 leaves|you can also use dried basil (3 tsp)|
 |oregano|2 tsp|
