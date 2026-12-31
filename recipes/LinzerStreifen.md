@@ -18,6 +18,10 @@ paginate: false
 
 # Linzer streifen
 
+|||
+|:-|:-|
+|![](../gfx/PXL_20261108_020105830.jpg)|![](../gfx/PXL_20261108_022951538.jpg)|
+
 |Ingredient|Amount (70 pieces)|Alternative Units|
 | :- | :- | :- |
 |butter |250 g|

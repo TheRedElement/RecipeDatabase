@@ -26,6 +26,8 @@ paginate: false
 
 # Lebkuchen
 
+![](../gfx/PXL_20261115_003405239.jpg)
+
 |Ingredient|Amount (70 pieces)|Alternative Units|
 | :- | :- | :- |
 |flour (rye) |300 g|
@@ -80,6 +82,8 @@ paginate: false
 6. let [Dough](#Dough) rest (mature) in a cool place overnight ($\ge 10\,\mathrm{h}$, better $\approx 24\,\mathrm{h}$)
 	1. cool meaning temperature $18-20\mathrm{^\circ C}$
 	2. if you make it in summer, you can put the dough in the fridge as well
+
+![](../gfx/PXL_20261114_205523241.jpg)
 
 ### Cookies
 

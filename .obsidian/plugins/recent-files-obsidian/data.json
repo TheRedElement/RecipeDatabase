@@ -9,12 +9,32 @@
       "path": "recipes/Strankerlgulasch.md"
     },
     {
-      "basename": "PotatoWedges",
-      "path": "recipes/PotatoWedges.md"
-    },
-    {
       "basename": "Lebkuchen",
       "path": "recipes/Lebkuchen.md"
+    },
+    {
+      "basename": "LinzerStreifen",
+      "path": "recipes/LinzerStreifen.md"
+    },
+    {
+      "basename": "RisottoAgliAsparagi",
+      "path": "recipes/RisottoAgliAsparagi.md"
+    },
+    {
+      "basename": "GefuellteNudl_Teig",
+      "path": "recipes/GefuellteNudl_Teig.md"
+    },
+    {
+      "basename": "Kasnudl",
+      "path": "recipes/Kasnudl.md"
+    },
+    {
+      "basename": "Krautfleckerl",
+      "path": "recipes/Krautfleckerl.md"
+    },
+    {
+      "basename": "PotatoWedges",
+      "path": "recipes/PotatoWedges.md"
     },
     {
       "basename": "Marmelade",
@@ -45,28 +65,8 @@
       "path": "recipes/Gulasch_Beef.md"
     },
     {
-      "basename": "RisottoAgliAsparagi",
-      "path": "recipes/RisottoAgliAsparagi.md"
-    },
-    {
-      "basename": "Kasnudl",
-      "path": "recipes/Kasnudl.md"
-    },
-    {
-      "basename": "LinzerStreifen",
-      "path": "recipes/LinzerStreifen.md"
-    },
-    {
       "basename": "Topfenschmarrn",
       "path": "recipes/Topfenschmarrn.md"
-    },
-    {
-      "basename": "GefuellteNudl_Teig",
-      "path": "recipes/GefuellteNudl_Teig.md"
-    },
-    {
-      "basename": "Krautfleckerl",
-      "path": "recipes/Krautfleckerl.md"
     },
     {
       "basename": "LinzerAugen",

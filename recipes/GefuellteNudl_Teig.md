@@ -17,6 +17,8 @@ paginate: false
 
 # Gefüllte Nudln
 
+![](../gfx/PXL_20261025_041606858.jpg)
+
 |Ingredient|Amount (16 pieces)|Alternative Units|
 | :- | :- | :- |
 |flour (wheat) |250 g|
@@ -34,6 +36,9 @@ paginate: false
 3. let rest for $\ge 1\,\mathrm{h}$
 
 ### Filling
+
+![](../gfx/PXL_20261025_040742608.jpg)
+
 
 1. take a small piece of dough
 2. roll it out until it's about as thick as a knives back

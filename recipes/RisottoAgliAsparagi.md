@@ -19,6 +19,8 @@ links:
 
 # Risotto agli asparagi
 
+![](../gfx/PXL_20261104_073536467.jpg)
+
 |Ingredient|Amount (4 portions)|
 | :- | :- |
 |water|1800 mL|

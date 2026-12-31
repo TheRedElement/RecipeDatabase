@@ -22,6 +22,10 @@ links:
 
 # Pizza
 
+|||
+|:-:|:-:|
+|![](../gfx/PXL_20261231_074838122.jpg)|![](../gfx/PXL_20261231_075047956.jpg)|
+
 - duration: $\mathrm{24\,h}$ + $\mathrm{24\,h}$ + $\mathrm{2\,h}$
 
 |Ingredient|Amount (4 portions)|Alternative units|
@@ -69,6 +73,10 @@ links:
 
 > once [Pre-dough](#Pre-dough) is done, it should have a lot of bubbles (fermentation)
 
+|pre fermentation|after 24 h|
+|:-:|:-:|
+|![](../gfx/PXL_20261229_031510107.jpg)|![](../gfx/PXL_20261230_032249953.jpg)|
+
 ### Main-dough
 
 |Ingredient|Amount|
@@ -104,6 +112,10 @@ links:
 8. cover with large container
 9. let rest for $\mathrm{30\,min}$
 
+|Decently smooth surface|30 min resting|
+|:-:|:-:|
+|![](../gfx/PXL_20261230_035057014.jpg)|![](../gfx/PXL_20261230_035104281.jpg)|
+
 #### Stretch and fold
 
 1. cover hands in a little bit of **olive oil**
@@ -122,6 +134,10 @@ links:
 
 > creates surface tension (avoids stickiness, adds gluten structure)
 
+|After stretch and fold|After 24 h|
+|:-:|:-:|
+|![](../gfx/PXL_20261230_042455108.jpg)|![](../gfx/PXL_20261231_050648182.jpg)|
+
 #### Portioning
 
 1. add **flour** onto working surface
@@ -137,6 +153,10 @@ links:
 	4. shape into ball
 	5. place into container and cover with lid
 	6. let rest for $\mathrm{2\,h}$
+
+|Portioned|
+|:-:|
+|![](../gfx/PXL_20261231_051528948.jpg)|
 
 ### Toppings
 
@@ -194,6 +214,10 @@ links:
 	8. rotate dough clockwise and let gravity stretch it little by little until you reach the wished size
 	9. place back on pizza peel
 
+|Shaped|
+|:-:|
+|![](../gfx/PXL_20261231_072159396.jpg)|
+
 #### Topping
 
 1. add [Tomato sauce](#Tomato%20sauce)
@@ -215,6 +239,9 @@ links:
 > [!NOTE] 
 > make sure to monitor your pizza so it doesn't burn as different ovens can behave differently
 
+|Using parchment paper|
+|:-:|
+|![](../gfx/PXL_20261231_074340984.jpg)|
 
 ## Freezing
 
@@ -249,6 +276,10 @@ links:
 5. transfer to ziplock bag/plastic wrap
 	1. make sure to cover as tightly as possible
 6. place back in freezer
+
+|Par baked|Frozen|
+|:-:|:-:|
+|![](../gfx/PXL_20261231_072810236.jpg)|![](../gfx/PXL_20261231_213105528.jpg)|
 
 #### Baking
 

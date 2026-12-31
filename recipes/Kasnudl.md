@@ -19,6 +19,8 @@ paginate: false
 
 # Kärntner Kasnudl 
 
+![](../gfx/PXL_20261025_041606858.jpg)
+
 |Ingredient|Amount (16 pieces)|Alternative Units|
 | :- | :- | :- |
 |curd |500 g|

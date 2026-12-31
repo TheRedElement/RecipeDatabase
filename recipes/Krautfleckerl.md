@@ -15,7 +15,9 @@ paginate: false
 ---
 
 
-# Name Of Dish
+# Krautfleckerl
+
+![](../gfx/PXL_20261013_074121091.jpg)
 
 |Ingredient|Amount (4 portions)|Alternative Units|
 | :- | :- | :- |

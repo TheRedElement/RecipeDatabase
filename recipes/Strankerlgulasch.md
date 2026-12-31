@@ -17,6 +17,8 @@ paginate: false
 
 # Strankerlgulasch
 
+![](../gfx/PXL_20261124_084934843.jpg)
+
 |Ingredient|Amount (4 portions)|Alternative Units|
 | :- | :- | :- |
 |water|600 mL|
