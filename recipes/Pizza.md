@@ -37,9 +37,10 @@ links:
 
 |Tool|Notes|
 | :- | :- |
-|Small container with lid|
-|Large container with lid|
-|Pizza stone|alternatively baking tray|
+|small container with lid|
+|large container with lid|
+|pizza stone|alternatively baking tray|
+|pizza peel|alternatively you can use a wooden cutting board|
 
 - #resource https://doughguy.co/pages/dough
 
@@ -77,7 +78,7 @@ links:
 |salt|15 g|
 |oil (olive)|0 mL|
 
-> prepare something to remove dough from your hands post kneading (dough-card, spatula)
+> [!IMPORTANT] prepare something to remove dough from your hands post kneading (dough-card, spatula)
 
 > [!IMPORTANT]
 > **water** has to be cold
@@ -179,7 +180,10 @@ links:
 1. add semolina onto dough balls (while still in container)
 	1. put a good amount on there
 		1. prevents sticking
-2. for each dough ball
+2. add semolina on pizza peel
+	1. to prevent pizza from sticking when transferring to oven
+	2. alternatively you can use parchment paper
+3. for each dough ball
 	1. take out of container
 	2. place into semolina bed
 	3. turn once (so it's covered on both sides)
@@ -188,7 +192,7 @@ links:
 	6. starting from the center, press air out of pizza towards the border
 	7. place fists into center without air and pick dough up
 	8. rotate dough clockwise and let gravity stretch it little by little until you reach the wished size
-	9. place back on working surface
+	9. place back on pizza peel
 
 #### Topping
 
@@ -205,14 +209,16 @@ links:
 
 1. transfer pizza onto pizza steel
 	1. do this *without* taking the pizza steel out of the oven
-	2. this is easiest done using a pizza shovel
-		1. alternatively you could use a large piece of cardboard or a thin wooden cutting board
-2. bake for $\approx \mathrm{12\,min}$
+	2. this is easiest done using a pizza peel 
+2. bake for $\approx \mathrm{10\,min}$
+	
+> [!NOTE] 
+> make sure to monitor your pizza so it doesn't burn as different ovens can behave differently
 
 
 ## Freezing
 
-> [!INFO]
+> [!NOTE]
 > frozen pizza will last for $\approx \mathrm{3\,months}$
 
 ### Pizza dough
@@ -229,7 +235,7 @@ links:
 1. let the dough come to room temperature on your counter-top
 	1. otherwise it won't stretch properly
 	2. make sure to not let it sit for too long ($\lesssim \mathrm{2h}$) as this could lead to bacteria
-2. proceed as usual ([Bringing it together](#Bringing%20it%20together))
+2. proceed as usual ([Bringing it together](#Bringing%20it%20together), etc.)
 
 ### Complete pizza (par baking)
 
