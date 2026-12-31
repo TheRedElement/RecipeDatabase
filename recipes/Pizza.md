@@ -86,7 +86,8 @@ links:
 |salt|18 g|
 |oil (olive)|0 mL|
 
-> [!IMPORTANT] prepare something to remove dough from your hands post kneading (dough-card, spatula)
+> [!IMPORTANT]
+> prepare something to remove dough from your hands post kneading (dough-card, spatula)
 
 > [!IMPORTANT]
 > **water** has to be cold
