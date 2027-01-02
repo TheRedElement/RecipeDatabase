@@ -11,6 +11,7 @@ marp: false
 paginate: false
 aliases:
 acknowledgements:
+  - Reiner Schmidt
 links:
   - https://youtu.be/Kg3hwmlCb5w?si=ECg-mSBzRINsT8w2
   - https://youtu.be/IAA4zi38jSk?si=1jWvWrZIc0u2Xz-K
@@ -28,7 +29,7 @@ links:
 
 - duration: $\mathrm{24\,h}$ + $\mathrm{24\,h}$ + $\mathrm{2\,h}$
 
-|Ingredient|Amount (4 portions)|Alternative units|
+|Ingredient|Amount (6 pizzas - 40 cm)|Alternative units|
 | :- | :- | :- |
 |flour|1000 g|
 |water|700 mL|70% hydration|
@@ -221,9 +222,11 @@ links:
 
 #### Topping
 
-1. add [Tomato sauce](#Tomato%20sauce)
+1. brush pizza with **olive oil** up to where the rim begins
+	1. acts as a moisture barrier and prevents dough from getting soggy
+2. add [Tomato sauce](#Tomato%20sauce)
 	1. make sure to not add to much (otherwise the pizza will be too moist and might not cook properly and stick)
-2. add
+3. add
 	1. a bit of **basil**
 	2. a little bit of **parmesan**
 	3. **mozzarella**
@@ -243,6 +246,40 @@ links:
 |Using parchment paper|
 |:-:|
 |![](../gfx/PXL_20261231_074340984.jpg)|
+
+## Variations
+
+### Reiners's one-day pizza
+
+#todo 
+
+|Ingredient|Amount (1 pizza - 45 cm)|Alternative units|
+| :- | :- | :- |
+|flour|500 g|
+|water (hand-warm)|330 mL|70% hydration|
+|salt|2 g|
+|sugar|5 g|
+|oil (olive)|10 g|0.75 tbsp, 11 mL|
+|yeast|10 g|
+|semolina|0 g|
+
+> [!IMPORTANT]
+> water has to be hand-warm
+
+1. combine **water**, **yeast**, **salt**, **sugar** in large bowl
+	1. make sure everything is dissolved in the **water**
+2. add **oil (olive)**
+3. add **flour**
+4. mix well an let sit for $\mathrm{5\,min}$ to hydrate
+5. knead for another $\mathrm{5\,min}$
+6. let sit at room temperature for $\approx \mathrm{11\,h}$ (fermentation)
+7. $\mathrm{1\,h}$ before baking
+	1. preheat oven to $\mathrm{260^\circ C}$
+		1. don't forget your pizza steel
+	2. knead dough one more time and shape into dough ball ([Portioning](#Portioning))
+	3. lightly cover ball with **oil (olive)**
+	4. cover with inverted bowl and let sit at room temperature for $\approx \mathrm{45\,min}$ (until you are ready to bake)
+8. shape the pizza and add toppings as desired ([Bringing it together](#Bringing%20it%20together))
 
 ## Freezing
 

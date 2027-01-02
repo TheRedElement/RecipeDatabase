@@ -1,20 +1,16 @@
 {
   "recentFiles": [
     {
+      "basename": "Pizza",
+      "path": "recipes/Pizza.md"
+    },
+    {
       "basename": "Tortillas",
       "path": "recipes/Tortillas.md"
     },
     {
-      "basename": "Tacos_CombinedDish",
-      "path": "recipes/Tacos_CombinedDish.md"
-    },
-    {
       "basename": "TortillaSauce",
       "path": "recipes/TortillaSauce.md"
-    },
-    {
-      "basename": "Pizza",
-      "path": "recipes/Pizza.md"
     },
     {
       "basename": "Bread_SourDough",
