@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Tortillas",
+      "path": "recipes/Tortillas.md"
+    },
+    {
       "basename": "Pizza",
       "path": "recipes/Pizza.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "OrangenKekse",
       "path": "recipes/OrangenKekse.md"
-    },
-    {
-      "basename": "Roesti",
-      "path": "recipes/Roesti.md"
     }
   ],
   "omittedPaths": [],
