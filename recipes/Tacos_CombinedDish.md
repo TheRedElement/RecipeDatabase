@@ -15,9 +15,6 @@ paginate: false
 
 # Tacos
 
-![300](../gfx/PXL_20250727_101432167.jpg)
-
-![300](../gfx/PXL_20250727_101516952.jpg)
 
 |Ingredient|Amount (4 portions)|
 | :- | :- |

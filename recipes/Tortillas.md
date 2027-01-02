@@ -32,10 +32,19 @@ links:
 2. mix **oil** and **flour** until crumbly 
 3. pour **water** over **flour** and knead into dough
 4. cover with bowl and let rest for $\approx \mathrm{1\,h}$
-5. cut in pieces of ... g
+5. cut in pieces of $\mathrm{40\,g}$ 
 6. flatten into $\mathrm{2\,mm}$ thick discs
 7. preheat pan
 8. roast discs until brown spots appear, then flip ($\approx \mathrm{2\,min}$)
 
+
+## Fillings
+
+- [TortillaSauce](TortillaSauce.md)
+- vegetables
+
+|||
+|:-:|:-:|
+|![](../gfx/PXL_20250727_101432167.jpg)|![](../gfx/PXL_20250727_101516952.jpg)|
 
 ## Notes

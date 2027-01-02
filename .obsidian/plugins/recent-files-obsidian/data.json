@@ -5,6 +5,14 @@
       "path": "recipes/Tortillas.md"
     },
     {
+      "basename": "Tacos_CombinedDish",
+      "path": "recipes/Tacos_CombinedDish.md"
+    },
+    {
+      "basename": "TortillaSauce",
+      "path": "recipes/TortillaSauce.md"
+    },
+    {
       "basename": "Pizza",
       "path": "recipes/Pizza.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "MisoRamen",
       "path": "recipes/MisoRamen.md"
-    },
-    {
-      "basename": "Mundibussi",
-      "path": "recipes/Mundibussi.md"
-    },
-    {
-      "basename": "OrangenKekse",
-      "path": "recipes/OrangenKekse.md"
     }
   ],
   "omittedPaths": [],
