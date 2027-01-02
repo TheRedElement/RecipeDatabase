@@ -266,6 +266,9 @@ links:
 > [!IMPORTANT]
 > water has to be hand-warm
 
+> [!NOTE]
+> if you want to bake your pizza at 18:00, start the preparation at 08:00
+
 1. combine **water**, **yeast**, **salt**, **sugar** in large bowl
 	1. make sure everything is dissolved in the **water**
 2. add **oil (olive)**
