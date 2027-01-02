@@ -259,7 +259,7 @@ links:
 |water (hand-warm)|330 mL|70% hydration|
 |salt|2 g|
 |sugar|5 g|
-|oil (olive)|10 g|0.75 tbsp, 11 mL|
+|oil (olive)|10 g|0.75 tbsp; 11 mL|
 |yeast|10 g|
 |semolina|0 g|
 
